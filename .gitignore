@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# MATLAB temporary and backup files
+*.asv
+*.m~
+
+# Operating-system files
+.DS_Store
+Thumbs.db
