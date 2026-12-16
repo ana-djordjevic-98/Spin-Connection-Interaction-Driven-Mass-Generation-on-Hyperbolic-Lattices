@@ -1,5 +1,3 @@
-# Spin-Connection-Interaction-Driven-Mass-Generation-on-Hyperbolic-Lattices
-
 # Hyperbolic-lattice tight-binding, Coulomb, and Hubbard calculations
 
 MATLAB codes for finite hyperbolic lattices `{p,q}`, covering the tight-binding (TB), Coulomb, and Hubbard models, each with and without a spin connection. The codes calculate the density of states (DOS) using the kernel polynomial method (KPM). The interacting calculations first determine self-consistent mean-field densities using exact diagonalization, then apply KPM to the resulting Hamiltonian.
