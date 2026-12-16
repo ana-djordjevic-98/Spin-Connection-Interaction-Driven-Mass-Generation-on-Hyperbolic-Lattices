@@ -1,0 +1,44 @@
+cff-version: "1.2.0"
+message: >-
+  If you use the code or data in this repository, please cite both the
+  accompanying paper listed under preferred-citation and the software
+  described by the top-level metadata in this file. For the software,
+  identify the version or commit used; include its version-specific
+  Zenodo DOI once an archived release is available.
+type: software
+title: "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices: Code and Data"
+authors:
+  - family-names: "Đorđević"
+    given-names: "Ana"
+  - family-names: "Juričić"
+    given-names: "Vladimir"
+repository-code: "https://github.com/ana-djordjevic-98/Spin-Connection-Interaction-Driven-Mass-Generation-on-Hyperbolic-Lattices"
+url: "https://github.com/ana-djordjevic-98/Spin-Connection-Interaction-Driven-Mass-Generation-on-Hyperbolic-Lattices"
+abstract: >-
+  MATLAB code and selected numerical data for tight-binding, Coulomb,
+  and Hubbard models on finite hyperbolic lattices, with and without
+  spin connection, together with Python code and data for CDW
+  critical-coupling calculations.
+keywords:
+  - hyperbolic lattices
+  - spin connection
+  - interaction-driven mass generation
+  - tight-binding model
+  - Hubbard model
+  - charge-density wave
+  - kernel polynomial method
+
+# Add the software's DOI, version, and release date here once an archived
+# release is available. These fields are intentionally omitted for now.
+
+preferred-citation:
+  type: article
+  title: "Spin Connection Can Switch Interaction-Driven Mass Generation on Hyperbolic Lattices"
+  authors:
+    - family-names: "Đorđević"
+      given-names: "Ana"
+    - family-names: "Juričić"
+      given-names: "Vladimir"
+  journal: "arXiv"
+  year: 2026
+  url: "https://arxiv.org/abs/2612.17328"
